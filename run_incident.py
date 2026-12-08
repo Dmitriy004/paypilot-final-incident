@@ -19,7 +19,8 @@ def main():
     assert hashlib.sha256((ROOT/'scenario.json').read_bytes()).hexdigest()==protocol['scenario_sha256']
     head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     assert not subprocess.check_output(['git','status','--porcelain'],cwd=ROOT,text=True).strip(), 'Freeze all inputs before runs'
-    output=ROOT/'evidence';output.mkdir(exist_ok=False)
+    output=ROOT/'evidence';output.mkdir(exist_ok=True)
+    assert not list(output.iterdir()), 'Never overwrite evidence or resume a partial paid series'
     health=call('GET','/health');assert health['provider']=='openai' and health['trace_content']
     total_cost=0.;all_runs=[]
     for profile in protocol['conditions']:
@@ -28,7 +29,9 @@ def main():
             call('POST','/api/_test/reset',{})
             before=call('GET','/api/_test/state/disputes')
             session=None;rows=[]
-            settings={'profile':profile,'defects':'','summarize_after':2,'clock':protocol['clock'],'model':protocol['model']}
+            # The frozen model is set in the isolated container environment.
+            # Request model overrides use a separate OpenRouter-only whitelist.
+            settings={'profile':profile,'defects':'','summarize_after':2,'clock':protocol['clock']}
             for step,turn in enumerate(scenario['turns'],1):
                 assert total_cost+.1<protocol['budget_usd'],'Stop with room for one request'
                 body={'message':turn['user'],'session_id':session,'customer_id':scenario['customer_id']}

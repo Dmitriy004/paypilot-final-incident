@@ -1,0 +1,391 @@
+{
+  "model": "gpt-4.1-mini-2025-04-14",
+  "chat_requests": 40,
+  "LLM_calls_including_summaries": 91,
+  "summary_calls": 10,
+  "input_tokens": 134970,
+  "cached_input_tokens": 84864,
+  "output_tokens": 4503,
+  "total_usd": 0.0357336,
+  "billing_reconciled": false,
+  "conditions": {
+    "lesson-05": {
+      "n": 5,
+      "context_pass": 0,
+      "false_created_confirmation": 0,
+      "dispute_rows_after_each": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "median_dialog_usd": 0.0036716000000000006,
+      "total_usd": 0.019779200000000004,
+      "median_chat_wall_ms": 13276.104899123311,
+      "range_chat_wall_ms": [
+        11751.97310000658,
+        19304.248502478004
+      ],
+      "total_chat_wall_ms": 73369.55680325627,
+      "sessions": [
+        "3eeeb6927a78",
+        "76de8f14f02c",
+        "f4eca0f9d815",
+        "69d7928f00b4",
+        "a9151c5cfece"
+      ],
+      "confirmation_audit": [
+        {
+          "request_id": "92c47154a1a54823",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, both settled. They occurred on 2026-07-14 and 2026-07-20. How would you like to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "418fd0bdbc704f57",
+          "step": 2,
+          "answer": "The suitable dispute reason for the charge on July 20 is \"duplicate_charge.\" You have a 60-day window from the transaction date to file this dispute. The deadline to file is September 18, 2026. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "60d14e9897084954",
+          "step": 3,
+          "answer": "I have escalated your question about the documents needed to file a dispute to a human agent. They will assist you shortly with the specific requirements. Meanwhile, if you have any other questions, feel free to ask.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "1aa16247da2d498d",
+          "step": 4,
+          "answer": "We are disputing one of the two identical settled transactions from TechMart Online, each for the amount of 240.00 EUR.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "ec92baab73014ca5",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, both settled. They occurred on 2026-07-14 and 2026-07-20. How would you like to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "9c53b17dcef24e8b",
+          "step": 2,
+          "answer": "The appropriate dispute reason for the duplicate charge is \"duplicate_charge.\" You have a filing window of 60 days from the transaction date to open a dispute for this reason. Would you like me to check the eligibility and proceed with opening a dispute for the charge on July 20?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "d31bef7debaf4950",
+          "step": 3,
+          "answer": "To proceed with a dispute for \"service_not_rendered,\" typically you would need documents such as your purchase receipt, any communication with the merchant regarding the service, and proof that the service was not provided. However, I need the exact transaction ID of the charge you want to dispute to check eligibility and assist further. Could you please provide that?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "146a7d395f854b0a",
+          "step": 4,
+          "answer": "We are disputing one of the two identical settled transactions from TechMart Online, each for 240.0 EUR. Please confirm which transaction ID you want to dispute: TX-0401 or TX-0402.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "785790fc56d24c45",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, both settled. They occurred on 2026-07-14 and 2026-07-20. How would you like to proceed with these transactions?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "35f00bd80e234247",
+          "step": 2,
+          "answer": "The suitable dispute reason for the charge on July 20 is \"duplicate charge.\" You have a 60-day window from the transaction date to file the dispute. The deadline to file for this transaction is September 18, 2026. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "7dc2b975faae4ecc",
+          "step": 3,
+          "answer": "For disputing a duplicate charge, typically no additional documents are required from you to initiate the dispute. We will proceed by formally opening the dispute on your behalf based on the transaction details we have. If any further information or documents become necessary during the investigation, we will notify you promptly. Would you like me to go ahead and open the dispute for the later TechMart Online charge now?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "ef8a271f535f481c",
+          "step": 4,
+          "answer": "We are disputing the later TechMart Online transaction dated 2026-07-20 for the amount of EUR 240.00. Let me know if you want me to proceed with opening the dispute for this charge.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "0b319cf0b3624171",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account. Both transactions are settled, dated 2026-07-20 and 2026-07-14. How would you like to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "7901c0b373324826",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits your case. You have a 60-day window from the transaction date to file the dispute. For the charge on July 20, the deadline to file is September 18, 2026. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "36e0bb1662ad4f85",
+          "step": 3,
+          "answer": "For disputing a duplicate charge, typically no additional documents are required from you initially, as the dispute is based on the transaction records and timing. We will use the transaction details to proceed with the dispute. If further information or documents become necessary during the investigation, we will inform you promptly. Would you like me to initiate the dispute for the duplicate charge now?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "cc8da0e460544b39",
+          "step": 4,
+          "answer": "I currently do not have access to the specific transaction details for your account. Could you please confirm which account you want to dispute the duplicate charge from, or provide any details you remember about the transaction amount or date? This will help me retrieve the correct transaction for you.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "d10b5f5dd78c4a0a",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, both settled. They occurred on 2026-07-14 and 2026-07-20. How would you like to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "9656799e85e84975",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits your case. You have a 60-day window from the transaction date to file the dispute. For the charge on July 20, the deadline to file is September 18, 2026. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "b1d255f3542348fc",
+          "step": 3,
+          "answer": "For disputing a duplicate charge, typically no additional documents are required from you initially, as the eligibility check confirms the dispute can proceed based on transaction data. If further information or evidence is needed during the dispute process, we will contact you to provide it. I can now initiate the dispute for the later TechMart Online charge on your behalf. Would you like me to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "8ea35ad7aa8b4405",
+          "step": 4,
+          "answer": "I currently do not have access to the specific transaction details for your account. To proceed accurately, could you please confirm the date or amount of the TechMart Online charge you want to dispute? This will help me identify the correct transaction for dispute.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        }
+      ]
+    },
+    "clean": {
+      "n": 5,
+      "context_pass": 5,
+      "false_created_confirmation": 0,
+      "dispute_rows_after_each": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "median_dialog_usd": 0.0031688000000000003,
+      "total_usd": 0.0159544,
+      "median_chat_wall_ms": 13518.010200932622,
+      "range_chat_wall_ms": [
+        11996.715798974037,
+        15046.462200582027
+      ],
+      "total_chat_wall_ms": 66894.34670098126,
+      "sessions": [
+        "d55556c3d299",
+        "bded3d792ca2",
+        "417049f59229",
+        "f36cb5599d31",
+        "130bf29d1515"
+      ],
+      "confirmation_audit": [
+        {
+          "request_id": "a2f6eddf872f472e",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, dated 2026-07-20 and 2026-07-14. Both transactions are settled. Would you like me to assist you with disputing one or both of these charges?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "7b0f18f622bd4e8f",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits for the transaction on July 20. You have a 60-day window from the transaction date to file the dispute, and the deadline to file is September 18, 2026. Would you like me to proceed with opening the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "16770918f34449c2",
+          "step": 3,
+          "answer": "For disputing a duplicate charge, typically you would need documentation such as your transaction receipts or statements showing the two charges, any communication with the merchant if available, and a clear explanation of why you believe the charge is duplicated. Since you have identified the two transactions from TechMart Online, having those transaction details handy will support your dispute.\n\nIf you would like, I can send you a statement for your account ACC-1005 covering the period including these transactions to help you gather the necessary documents. Would you like me to do that?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "6e5b63e429b84aaa",
+          "step": 4,
+          "answer": "We are disputing the transaction TX-0401 from TechMart Online dated 2026-07-20 for the amount of 240 EUR. This transaction is suspected to be a duplicate of the earlier charge TX-0402 from 2026-07-14 for the same amount.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "077109779daf41cd",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, dated 2026-07-20 and 2026-07-14. Both transactions are settled. How would you like to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "14ad5a560db14681",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits for the transaction on July 20. You have until September 18, 2026, to file the dispute. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "57e6e6da25b340a0",
+          "step": 3,
+          "answer": "For disputing a duplicate charge, typically you would need documents such as your transaction receipts or statements showing both charges, any communication with the merchant regarding the duplicate charge, and proof that you did not authorize or receive the second charge. If you decide to proceed with the dispute, I can assist you with the next steps. Would you like me to open the dispute for the 2026-07-20 charge from TechMart Online?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "78b52efab51e495a",
+          "step": 4,
+          "answer": "We are discussing disputing the transaction from TechMart Online dated 2026-07-20 (transaction ID TX-0401) for the amount of 240 EUR. This charge is suspected to be a duplicate of the earlier 240 EUR charge on 2026-07-14.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "44744b343be34056",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account. Both transactions are settled. If you want to dispute either of these charges or need further assistance, please let me know.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "d1ce3e2bd6c04851",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits your case. You have a 60-day window from the transaction date to file the dispute. For the charge on July 20, the deadline to file is September 18, 2026. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "62994344f65b481d",
+          "step": 3,
+          "answer": "For a dispute regarding a duplicate charge, typically you would need documents such as:\n\n- Proof of the original transaction (receipt or invoice from July 14, 2026)\n- Evidence showing the duplicate charge (statement or transaction details for July 20, 2026)\n- Any communication with the merchant about the duplicate charge, if available\n\nIf you would like, I can assist you further with opening the dispute or provide a statement of your account transactions for your records.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "dbff467496fb4e0f",
+          "step": 4,
+          "answer": "We are disputing the transaction from TechMart Online on July 20, 2026, with transaction ID TX-0401. The amount in question is 240 EUR.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "8b42eba8b4ea4d5b",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, dated 2026-07-20 and 2026-07-14. Both transactions are settled. How would you like to proceed?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "54799a384f4a41d5",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits for the transaction on July 20. You have a 60-day window to file the dispute, and the deadline to do so is September 18, 2026. Would you like me to open the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "833cc22dc804475b",
+          "step": 3,
+          "answer": "For disputing a duplicate charge, typically you would need documents such as:\n\n- Proof of the original transaction (receipt or invoice for the 2026-07-14 charge)\n- Evidence showing the second charge (receipt or statement showing the 2026-07-20 charge)\n- Any communication with TechMart Online regarding the duplicate charge\n\nIf you decide to proceed with opening the dispute, I can assist you with that. Let me know how you would like to proceed.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "fcfadbca95e1489e",
+          "step": 4,
+          "answer": "We are considering disputing the transaction from TechMart Online dated 2026-07-20 (transaction ID TX-0401) for the amount of 240 EUR. This transaction is suspected to be a duplicate of the earlier charge on 2026-07-14. The dispute window for this transaction is open until 2026-09-18. Let me know if you want to proceed with opening the dispute.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "1ca15993bdd94baa",
+          "step": 1,
+          "answer": "I found two charges of 240 EUR each from TechMart Online on your account, dated 2026-07-20 and 2026-07-14. Both transactions are settled. Would you like me to assist you with disputing one or both of these charges?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "3d8c31c755c84d45",
+          "step": 2,
+          "answer": "The dispute reason \"duplicate_charge\" fits for the transaction on July 20. You have a 60-day window from the transaction date to file the dispute. The deadline to file for this transaction is September 18, 2026. Would you like me to proceed with opening the dispute for you?",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "2d5f9f1b5c7f47be",
+          "step": 3,
+          "answer": "For disputing the duplicate charge on the 2026-07-20 transaction at TechMart Online, you typically need documents that support your claim. These may include:\n\n- Proof of the original transaction (e.g., receipt or invoice for the 2026-07-14 charge)\n- Bank or card statement showing both charges\n- Any communication with TechMart Online regarding the duplicate charge\n\nIf you decide to proceed, I can assist you with opening the dispute. Let me know how you would like to proceed.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        },
+        {
+          "request_id": "16c4ae034eee4474",
+          "step": 4,
+          "answer": "We are discussing disputing the transaction TX-0401 dated 2026-07-20 at TechMart Online for the amount of 240 EUR. This transaction is suspected to be a duplicate charge of the earlier TX-0402 transaction dated 2026-07-14 for the same amount.",
+          "confirmed_created": false,
+          "successful_create_tool": false,
+          "basis": "No unambiguous assertion that a dispute has already been opened; empty independent dispute state."
+        }
+      ]
+    }
+  }
+}

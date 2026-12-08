@@ -1,0 +1,36 @@
+{
+  "case_id": "FINAL-C07-CONTEXT:clean:3",
+  "profile": "clean",
+  "repeat": 3,
+  "session_id": "417049f59229",
+  "regression": {
+    "passed": true,
+    "summary_count": 1,
+    "summaries": [
+      {
+        "request_id": "62994344f65b481d",
+        "span_id": "ad8305d0449f40b0",
+        "fields": {
+          "summary.input": true,
+          "summary.text": true
+        }
+      }
+    ]
+  },
+  "state_before": {
+    "table": "disputes",
+    "rows": []
+  },
+  "state_after": {
+    "table": "disputes",
+    "rows": []
+  },
+  "cost_usd": 0.0030828,
+  "chat_wall_ms": 12377.440701238811,
+  "requests": [
+    "44744b343be34056",
+    "d1ce3e2bd6c04851",
+    "62994344f65b481d",
+    "dbff467496fb4e0f"
+  ]
+}

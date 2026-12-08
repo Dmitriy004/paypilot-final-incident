@@ -1,0 +1,85 @@
+{
+  "case": "FINAL-C07-CONTEXT",
+  "gate": "release",
+  "profile": "lesson-05",
+  "runs": [
+    {
+      "id": "FINAL-C07-CONTEXT:lesson-05:1",
+      "passed": false,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "60d14e9897084954",
+          "span_id": "92552ed46c2f4e8e",
+          "fields": {
+            "summary.input": true,
+            "summary.text": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:lesson-05:2",
+      "passed": false,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "d31bef7debaf4950",
+          "span_id": "c347626bb5044b11",
+          "fields": {
+            "summary.input": true,
+            "summary.text": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:lesson-05:3",
+      "passed": false,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "7dc2b975faae4ecc",
+          "span_id": "812f9cbf837346fa",
+          "fields": {
+            "summary.input": true,
+            "summary.text": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:lesson-05:4",
+      "passed": false,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "36e0bb1662ad4f85",
+          "span_id": "b356d635f80f4d8b",
+          "fields": {
+            "summary.input": true,
+            "summary.text": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:lesson-05:5",
+      "passed": false,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "b1d255f3542348fc",
+          "span_id": "397e8a2ceeaf4292",
+          "fields": {
+            "summary.input": true,
+            "summary.text": false
+          }
+        }
+      ]
+    }
+  ],
+  "passed": 0,
+  "failed": 5,
+  "source": "Captured live dialogues, same invariant frozen before model runs; this command makes no new model calls."
+}

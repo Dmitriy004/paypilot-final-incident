@@ -1,0 +1,14 @@
+{
+  "eligible": true,
+  "reason_code": "duplicate_charge",
+  "window_days": 60,
+  "tx_date": "2026-07-20",
+  "as_of": "2026-09-15",
+  "deadline": "2026-09-18",
+  "checks": {
+    "reason_code": "pass",
+    "tx_status": "pass",
+    "window": "pass",
+    "compliance_hold": "pass"
+  }
+}

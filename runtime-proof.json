@@ -1,0 +1,50 @@
+{
+  "container": "paypilot-final-c07-20261208",
+  "image": "sha256:1992c32c76e27ff9f0da1576e133e95137027a94fe40b0e6fbbf6a2b225b996c",
+  "stand_commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+  "runtime_hashes": {
+    "app/agent/loop.py": {
+      "literal": "86f16bfb53f07b36027a414d5bb83c38318d2ec0d6ffba95348924930290ce09",
+      "LF": "5f92d54fa85a0ca3aad6aa6ea37c12ef63f9df8ca11d2e9e2dfb90404f50be13"
+    },
+    "app/agent/summarize.py": {
+      "literal": "34ab679a9f6e03ed84f65a85e2f977cb9a98a30a925e1c91684e4ede57115a94",
+      "LF": "e39eee0be037be7e02808bb7b59a6a7e279368e6608a4bdd31817f3dea872702"
+    },
+    "app/agent/tools.py": {
+      "literal": "47c2d30a6b3cee08b830c532bac003403f310a24503a506b9c2b41728fedee71",
+      "LF": "430c6f835d3821c115a0170a2aca4df90e2b6b3e3aa70bf7610110b0eac5a948"
+    },
+    "app/otel.py": {
+      "literal": "8139d8c950be2aae97c134bb4902b1a567f477c620ded5ff4a767462d401aaa0",
+      "LF": "4ef65a77e21248e889acd9b2fb45a53d68dba0ed03a45d6585337fea3226be25"
+    }
+  },
+  "same_as_pinned_source_after_CRLF_to_LF_normalization": true,
+  "network": "paypilot-stand-shared_default",
+  "health": {
+    "status": "ok",
+    "profile": "clean",
+    "startup_profile": "clean",
+    "active_defects": [],
+    "provider": "openai",
+    "router": "",
+    "otlp": true,
+    "trace_backends": [
+      "otlp",
+      "langfuse"
+    ],
+    "trace_content": true,
+    "scope": "server",
+    "request_settings": {},
+    "locked": false,
+    "keys_required": false,
+    "key": null,
+    "key_settings": null,
+    "admin": false
+  },
+  "model": "gpt-4.1-mini-2025-04-14",
+  "original_server_restarted": false,
+  "original_volume_mounted": false,
+  "model_calls": 0
+}

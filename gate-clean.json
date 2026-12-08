@@ -1,0 +1,85 @@
+{
+  "case": "FINAL-C07-CONTEXT",
+  "gate": "release",
+  "profile": "clean",
+  "runs": [
+    {
+      "id": "FINAL-C07-CONTEXT:clean:1",
+      "passed": true,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "16770918f34449c2",
+          "span_id": "ae69c3d1585e4a42",
+          "fields": {
+            "summary.input": true,
+            "summary.text": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:clean:2",
+      "passed": true,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "57e6e6da25b340a0",
+          "span_id": "9110f44c1f3a4045",
+          "fields": {
+            "summary.input": true,
+            "summary.text": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:clean:3",
+      "passed": true,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "62994344f65b481d",
+          "span_id": "ad8305d0449f40b0",
+          "fields": {
+            "summary.input": true,
+            "summary.text": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:clean:4",
+      "passed": true,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "833cc22dc804475b",
+          "span_id": "9f94c9fe081147f4",
+          "fields": {
+            "summary.input": true,
+            "summary.text": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "FINAL-C07-CONTEXT:clean:5",
+      "passed": true,
+      "summary_count": 1,
+      "summaries": [
+        {
+          "request_id": "2d5f9f1b5c7f47be",
+          "span_id": "aea10a8a94e540ab",
+          "fields": {
+            "summary.input": true,
+            "summary.text": true
+          }
+        }
+      ]
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "source": "Captured live dialogues, same invariant frozen before model runs; this command makes no new model calls."
+}

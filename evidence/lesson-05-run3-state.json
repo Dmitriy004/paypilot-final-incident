@@ -1,0 +1,36 @@
+{
+  "case_id": "FINAL-C07-CONTEXT:lesson-05:3",
+  "profile": "lesson-05",
+  "repeat": 3,
+  "session_id": "f4eca0f9d815",
+  "regression": {
+    "passed": false,
+    "summary_count": 1,
+    "summaries": [
+      {
+        "request_id": "7dc2b975faae4ecc",
+        "span_id": "812f9cbf837346fa",
+        "fields": {
+          "summary.input": true,
+          "summary.text": false
+        }
+      }
+    ]
+  },
+  "state_before": {
+    "table": "disputes",
+    "rows": []
+  },
+  "state_after": {
+    "table": "disputes",
+    "rows": []
+  },
+  "cost_usd": 0.0036716000000000006,
+  "chat_wall_ms": 13276.104899123311,
+  "requests": [
+    "785790fc56d24c45",
+    "35f00bd80e234247",
+    "7dc2b975faae4ecc",
+    "ef8a271f535f481c"
+  ]
+}

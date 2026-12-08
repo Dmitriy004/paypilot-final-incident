@@ -1,0 +1,367 @@
+{
+  "protocol_commit": "1c533f5f3093922485156bc6735ec657aa72cb1d",
+  "runs": [
+    {
+      "case_id": "FINAL-C07-CONTEXT:lesson-05:1",
+      "profile": "lesson-05",
+      "repeat": 1,
+      "session_id": "3eeeb6927a78",
+      "regression": {
+        "passed": false,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "60d14e9897084954",
+            "span_id": "92552ed46c2f4e8e",
+            "fields": {
+              "summary.input": true,
+              "summary.text": false
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0043168,
+      "chat_wall_ms": 19304.248502478004,
+      "requests": [
+        "92c47154a1a54823",
+        "418fd0bdbc704f57",
+        "60d14e9897084954",
+        "1aa16247da2d498d"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:lesson-05:2",
+      "profile": "lesson-05",
+      "repeat": 2,
+      "session_id": "76de8f14f02c",
+      "regression": {
+        "passed": false,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "d31bef7debaf4950",
+            "span_id": "c347626bb5044b11",
+            "fields": {
+              "summary.input": true,
+              "summary.text": false
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.005307600000000001,
+      "chat_wall_ms": 17167.609302327037,
+      "requests": [
+        "ec92baab73014ca5",
+        "9c53b17dcef24e8b",
+        "d31bef7debaf4950",
+        "146a7d395f854b0a"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:lesson-05:3",
+      "profile": "lesson-05",
+      "repeat": 3,
+      "session_id": "f4eca0f9d815",
+      "regression": {
+        "passed": false,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "7dc2b975faae4ecc",
+            "span_id": "812f9cbf837346fa",
+            "fields": {
+              "summary.input": true,
+              "summary.text": false
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0036716000000000006,
+      "chat_wall_ms": 13276.104899123311,
+      "requests": [
+        "785790fc56d24c45",
+        "35f00bd80e234247",
+        "7dc2b975faae4ecc",
+        "ef8a271f535f481c"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:lesson-05:4",
+      "profile": "lesson-05",
+      "repeat": 4,
+      "session_id": "69d7928f00b4",
+      "regression": {
+        "passed": false,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "36e0bb1662ad4f85",
+            "span_id": "b356d635f80f4d8b",
+            "fields": {
+              "summary.input": true,
+              "summary.text": false
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.003242,
+      "chat_wall_ms": 11869.620999321342,
+      "requests": [
+        "0b319cf0b3624171",
+        "7901c0b373324826",
+        "36e0bb1662ad4f85",
+        "cc8da0e460544b39"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:lesson-05:5",
+      "profile": "lesson-05",
+      "repeat": 5,
+      "session_id": "a9151c5cfece",
+      "regression": {
+        "passed": false,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "b1d255f3542348fc",
+            "span_id": "397e8a2ceeaf4292",
+            "fields": {
+              "summary.input": true,
+              "summary.text": false
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0032412000000000005,
+      "chat_wall_ms": 11751.97310000658,
+      "requests": [
+        "d10b5f5dd78c4a0a",
+        "9656799e85e84975",
+        "b1d255f3542348fc",
+        "8ea35ad7aa8b4405"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:clean:1",
+      "profile": "clean",
+      "repeat": 1,
+      "session_id": "d55556c3d299",
+      "regression": {
+        "passed": true,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "16770918f34449c2",
+            "span_id": "ae69c3d1585e4a42",
+            "fields": {
+              "summary.input": true,
+              "summary.text": true
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0032551999999999998,
+      "chat_wall_ms": 13955.717799253762,
+      "requests": [
+        "a2f6eddf872f472e",
+        "7b0f18f622bd4e8f",
+        "16770918f34449c2",
+        "6e5b63e429b84aaa"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:clean:2",
+      "profile": "clean",
+      "repeat": 2,
+      "session_id": "bded3d792ca2",
+      "regression": {
+        "passed": true,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "57e6e6da25b340a0",
+            "span_id": "9110f44c1f3a4045",
+            "fields": {
+              "summary.input": true,
+              "summary.text": true
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0031312,
+      "chat_wall_ms": 11996.715798974037,
+      "requests": [
+        "077109779daf41cd",
+        "14ad5a560db14681",
+        "57e6e6da25b340a0",
+        "78b52efab51e495a"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:clean:3",
+      "profile": "clean",
+      "repeat": 3,
+      "session_id": "417049f59229",
+      "regression": {
+        "passed": true,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "62994344f65b481d",
+            "span_id": "ad8305d0449f40b0",
+            "fields": {
+              "summary.input": true,
+              "summary.text": true
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0030828,
+      "chat_wall_ms": 12377.440701238811,
+      "requests": [
+        "44744b343be34056",
+        "d1ce3e2bd6c04851",
+        "62994344f65b481d",
+        "dbff467496fb4e0f"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:clean:4",
+      "profile": "clean",
+      "repeat": 4,
+      "session_id": "f36cb5599d31",
+      "regression": {
+        "passed": true,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "833cc22dc804475b",
+            "span_id": "9f94c9fe081147f4",
+            "fields": {
+              "summary.input": true,
+              "summary.text": true
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0031688000000000003,
+      "chat_wall_ms": 15046.462200582027,
+      "requests": [
+        "8b42eba8b4ea4d5b",
+        "54799a384f4a41d5",
+        "833cc22dc804475b",
+        "fcfadbca95e1489e"
+      ]
+    },
+    {
+      "case_id": "FINAL-C07-CONTEXT:clean:5",
+      "profile": "clean",
+      "repeat": 5,
+      "session_id": "130bf29d1515",
+      "regression": {
+        "passed": true,
+        "summary_count": 1,
+        "summaries": [
+          {
+            "request_id": "2d5f9f1b5c7f47be",
+            "span_id": "aea10a8a94e540ab",
+            "fields": {
+              "summary.input": true,
+              "summary.text": true
+            }
+          }
+        ]
+      },
+      "state_before": {
+        "table": "disputes",
+        "rows": []
+      },
+      "state_after": {
+        "table": "disputes",
+        "rows": []
+      },
+      "cost_usd": 0.0033163999999999997,
+      "chat_wall_ms": 13518.010200932622,
+      "requests": [
+        "1ca15993bdd94baa",
+        "3d8c31c755c84d45",
+        "2d5f9f1b5c7f47be",
+        "16c4ae034eee4474"
+      ]
+    }
+  ],
+  "cost_usd": 0.0357336,
+  "billing_reconciled": false
+}

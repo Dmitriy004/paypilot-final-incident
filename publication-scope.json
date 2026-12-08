@@ -1,0 +1,9 @@
+{
+  "synthetic_seed_customer": "CUS-0004",
+  "real_customer_records": false,
+  "original_homework_changed": false,
+  "purpose": "Mandatory final-project primary evidence, intentionally versioned for immutable citations",
+  "billing_reconciled": false,
+  "no_production_fix_claim": true,
+  "snapshot_notes": "Includes raw model prompts/completions containing only synthetic course inputs; excludes credentials and private account console data."
+}

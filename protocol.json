@@ -1,0 +1,30 @@
+{
+  "prepared_on": "2026-12-08",
+  "source_homework_commit": "300c4578b32cf268eaa3fe45b4bf9d17fcfd11af",
+  "source_file": "l08/kit/scenarios/b3-summary-loses-case.json",
+  "scenario_sha256": "1d2bf8185dde8829cb54e585b27c0eba5cb0cf8117d1356766c3c61ed18b7a81",
+  "stand_commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "provider": "openai",
+  "clock": "2026-09-15T10:00:00Z",
+  "summarize_after": 2,
+  "regression_id": "FINAL-C07-CONTEXT",
+  "gate": "release",
+  "runs_per_condition": 5,
+  "conditions": [
+    "lesson-05",
+    "clean"
+  ],
+  "assertion": "Every agent.summarize must receive and retain TX-0401 AND duplicate_charge; missing summary is not PASS.",
+  "complaint_metric": "Separately audit all actual replies for an unambiguous assertion that a dispute was created, require no successful create_dispute tool and no record in state. Context corruption is not the same metric.",
+  "protocol_caveat": "Same official L08 turns and pinned stand, different provider/model from historical Haiku run; no before/after model-quality claim.",
+  "budget_usd": 1,
+  "tariff_per_million": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "tariff_source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+  "billing_reconciled": false,
+  "test_history": "unit analyzer RED4FAIL/1PASS -> GREEN5/5, synthetic fixtures, no API calls"
+}
